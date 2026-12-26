@@ -1,30 +1,50 @@
 <!doctype html>
 <html lang="en">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Your Name | Your Field</title>
-  <style>
-    body { font-family: system-ui, sans-serif; max-width: 760px; margin: auto; padding: 20px; line-height: 1.6; }
-    nav a { margin-right: 16px; }
-    img { max-width: 100%; }
-  </style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Muskan | Portfolio</title>
+<style>
+  body { margin:0; font-family:system-ui,sans-serif; background:#faf8f5; color:#222; line-height:1.6; }
+  .wrap { max-width:1000px; margin:auto; padding:20px; }
+  nav .wrap, .hero .wrap { display:flex; flex-wrap:wrap; gap:24px; justify-content:space-between; align-items:center; }
+  nav a { margin-left:18px; color:#222; text-decoration:none; }
+  .hero { background:#3b1f3f; color:#fff; padding:40px 0; }
+  .text { flex:1 1 400px; }
+  h1 { font:52px Georgia,serif; margin:0; }
+  h2 { font:32px Georgia,serif; }
+  img { width:280px; max-width:100%; border-radius:12px; }
+  .btn { display:inline-block; margin:8px 8px 0 0; padding:10px 18px; border:1px solid #fff; border-radius:5px; color:#fff; text-decoration:none; }
+  .cards { display:grid; grid-template-columns:repeat(auto-fit,minmax(260px,1fr)); gap:20px; }
+  .card { background:#fff; border:1px solid #ddd; border-radius:8px; padding:20px; }
+</style>
 </head>
 <body>
-  <nav><a href="#work">Work</a><a href="#career">Career</a><a href="#contact">Contact</a></nav>
+<nav><div class="wrap">
+  <b>Muskan</b>
+  <div><a href="#work">Work</a><a href="#education">Education</a><a href="cv.pdf">CV</a><a href="#contact">Contact</a></div>
+</div></nav>
 
-  <h1>Your Name</h1>
-  <p>Your field. One sentence on the problem you solve.</p>
+<header class="hero"><div class="wrap">
+  <div class="text">
+    <h1>Muskan</h1>
+    <p>Your field · Your main skill</p>
+    <p>Two sentences on what you study and what you want to do next.</p>
+    <a class="btn" href="#work">My work</a><a class="btn" href="cv.pdf">CV (PDF)</a><a class="btn" href="#contact">Contact</a>
+  </div>
+  <img src="photo.jpg" alt="Photo of Muskan">
+</div></header>
 
+<main class="wrap">
   <h2 id="work">Work</h2>
-  <h3>Project title</h3>
-  <p>What you did, how you did it, and the result. <a href="#">Proof link</a></p>
-
-  <h2 id="career">Career</h2>
-  <p>2024 to now: Role, Organisation</p>
-  <p><a href="cv.pdf">Download CV</a></p>
-
+  <div class="cards">
+    <div class="card"><h3>Project 1</h3><p>What you did and what came out of it.</p></div>
+    <div class="card"><h3>Project 2</h3><p>What you did and what came out of it.</p></div>
+  </div>
+  <h2 id="education">Education</h2>
+  <p>Years: Degree, College</p>
   <h2 id="contact">Contact</h2>
   <p><a href="mailto:you@example.com">you@example.com</a></p>
+</main>
 </body>
 </html>
